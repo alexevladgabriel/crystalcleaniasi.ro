@@ -18,7 +18,8 @@ const socials = [
   { name: "Facebook", icon: Facebook, href: import.meta.env.CCI_FACEBOOK },
   { name: "Instagram", icon: Instagram, href: import.meta.env.CCI_INSTAGRAM },
 ];
-const { CCI_NAME, CCI_YEAR } = import.meta.env;
+const CCI_NAME = import.meta.env.CCI_NAME || "CrystalClean";
+const CCI_YEAR = import.meta.env.CCI_YEAR || "2023";
 const currentYear = new Date().getFullYear();
 ---
 
