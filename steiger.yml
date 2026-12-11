@@ -1,0 +1,10 @@
+build:
+  crystalcleaniasi-ro:
+    type: docker
+    context: .
+    dockerfile: Dockerfile
+    args:
+      - "--cache-from"
+      - "type=gha,scope=crystalcleaniasi-ro"
+      - "--cache-to"
+      - "type=gha,mode=max,scope=crystalcleaniasi-ro"
